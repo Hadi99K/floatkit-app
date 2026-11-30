@@ -21,6 +21,7 @@
 *   **Bookmark Manager:** Save and organize favorite web links into custom folders. Inline link preview in global search and saving directly from other apps via the system Share menu.
 *   **Screenshot Access:** Quickly view and manage recent captures directly from the panel.
 *   **App Launcher:** Instantly search, launch, and pin your favorite apps to the sidebar dock. Supports drag-and-drop reordering and edit mode for managing pinned apps.
+*   **Widgets Panel:** Host installed Android home-screen widgets directly in the floating overlay across multiple customizable pages, with drag-to-move, edge/corner resizing, and a searchable widget picker.
 *   **Tools Panel:** Quick system controls including media volume and display brightness sliders, instant screenshot capture, and power menu access—all without leaving your current app.
 *   **Mini Games Panel:** A tactile, zero-latency floating mini games console embedded directly into your floating dock. Play Floaty (Free to play), Stacker (Tower Drop), Retro Neon Snake, or the high-speed Lane Racer over any app.
 *   **Feedback & Feature Requests:** In-app community board in Settings powered by Fedo. Suggest new features, report bugs, and upvote community ideas to shape the roadmap—completely free with anonymous privacy protection.
