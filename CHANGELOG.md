@@ -1,6 +1,15 @@
 # Floatkit Changelog
 
-- Latest Production Version: v1.7.3 (32)
+- Latest Production Version: v1.8.0 (33)
+
+## [1.8.0] - 2026-11-30
+### Added
+- **Widgets Panel:** Host installed Android home-screen widgets directly inside the floating overlay across multiple customizable pages, with drag-to-move, edge/corner resizing, and a searchable widget picker.
+- **Pill Slide-to-Open Gesture:** Added a `Pill Open Gesture` option (`Tap`, `Slide`, or `Both`) in Customization settings to open the floating panel by sliding inward on the sidebar pill.
+- **Panel Open Behavior:** Added `On Panel Open` (`Last` vs `Start`) and a `Start Panel` selector in Settings to choose between reopening the last used panel or always starting on a fixed panel.
+
+### Fixed
+- **Brightness Slider Crash:** Fixed an `IllegalArgumentException` on devices that restrict writing non-public `screen_brightness_float` settings by falling back safely to `Settings.System.SCREEN_BRIGHTNESS`.
 
 ## [1.7.3] - 2026-10-26
 ### Fixed
