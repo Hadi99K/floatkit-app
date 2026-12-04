@@ -1,6 +1,16 @@
 # Floatkit Changelog
 
-- Latest Production Version: v1.8.0 (33)
+- Latest Production Version: v1.8.1 (34)
+
+## [1.8.1] - 2026-12-04
+### Added
+- **Category Header Dropdown:** Replaced the `+` button in panel category headers with a dropdown menu for quick category/page switching and `Add New`.
+- **Upgraded Onboarding & Paywall Flow:** Refined Floatkit-native onboarding with tool constellation motion, sidebar tool picker, first-open prize task confetti celebration, and streamlined paywall dialog actions.
+
+### Fixed
+- **Overlay Pill Ghosting & Open/Close Glitch:** Split the collapsed edge handle and expanded panel into dedicated overlay windows so opening and closing panels no longer ghosts or slides the sidebar pill across the screen.
+- **Edge Pill Touch Bounds:** Refined collapsed pill touch target bounds in slide-to-open mode to prevent accidental interference near screen edges.
+- **ANR & Crashes:** Fixed some bugs causing ANR and crashes on some devices. 
 
 ## [1.8.0] - 2026-11-30
 ### Added
