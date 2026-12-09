@@ -20,7 +20,7 @@
 *   **Voice Memos:** Record high-quality audio notes (44.1 kHz) while multitasking.
 *   **Bookmark Manager:** Save and organize favorite web links into custom folders. Inline link preview in global search and saving directly from other apps via the system Share menu.
 *   **Screenshot Access:** Quickly view and manage recent captures directly from the panel.
-*   **App Launcher:** Instantly search, launch, and pin your favorite apps to the sidebar dock. Supports drag-and-drop reordering and edit mode for managing pinned apps.
+*   **App Launcher & Freeform Windows:** Search installed or pinned apps from an expandable header search bar, pin favorites to the dock with drag-and-drop reordering, and launch apps directly into native Android floating freeform windows (or full screen) via tap or long-press menu.
 *   **Widgets Panel:** Host installed Android home-screen widgets directly in the floating overlay across multiple customizable pages, with drag-to-move, edge/corner resizing, and a searchable widget picker.
 *   **Tools Panel:** Quick system controls including media volume and display brightness sliders, instant screenshot capture, and power menu access—all without leaving your current app.
 *   **Mini Games Panel:** A tactile, zero-latency floating mini games console embedded directly into your floating dock. Play Floaty (Free to play), Stacker (Tower Drop), Retro Neon Snake, or the high-speed Lane Racer over any app.
