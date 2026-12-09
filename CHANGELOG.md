@@ -1,6 +1,13 @@
 # Floatkit Changelog
 
-- Latest Production Version: v1.8.1 (34)
+- Latest Production Version: v1.8.2 (35)
+
+## [1.8.2] - 2026-12-09
+### Added
+- **Native Freeform Window Mode & Mini-Bubble Switcher:** Launch installed apps into native Android floating freeform windows from **App Launcher**, **Pinned Apps**, and **Global Search** (tap mode toggle or long-press launch menu), paired with a single draggable floating mini-bubble switcher card, multi-window cascade, and a bottom drag-to-hide dismiss target.
+- **App Launcher Expandable Header Search:** Moved app search into an animated expandable search icon in the App Launcher header to keep more vertical space for the app grid.
+- **Legal & Documentation Updates:** Updated the Privacy Policy, Terms of Service, in-app Legal screens (`LegalScreens.kt`), Help & Support FAQs, and `README.md` for Freeform Windows support.
+- **Back button in global search:** Added a back button in the global search panel.
 
 ## [1.8.1] - 2026-12-04
 ### Added

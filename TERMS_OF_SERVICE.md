@@ -1,12 +1,12 @@
 # Terms of Service for Floatkit
 
-**Effective Date:** November 2026
+**Effective Date:** December 2026
 
 Welcome to Floatkit! By accessing or using our application, you agree to be bound by these Terms of Service. If you disagree with any part of the terms, you may not access the service.
 
 ## 1. Description of Service
 
-Floatkit is a mobile utility application designed to provide a floating sidebar dock, allowing quick access to productivity tools like a to-do list, quick reminders, clipboard history, notes, bookmarks, recent screenshots, voice memos, and a universal search. The application also includes an App Launcher for quick access to installed applications, a Widgets Panel for hosting, arranging, and resizing installed Android home-screen widgets across customizable pages, a Tools Panel for system controls including display brightness, media volume, screenshot capture, and power menu access, and a Mini Games Panel offering lightweight arcade games (such as Floaty, Stacker, Retro Neon Snake, and Lane Racer) directly within the floating overlay. The application prioritizes privacy by storing your personal data locally on your device, though certain features like Web Search and fetching link previews may require an internet connection.
+Floatkit is a mobile utility application designed to provide a floating sidebar dock, allowing quick access to productivity tools like a to-do list, quick reminders, clipboard history, notes, bookmarks, recent screenshots, voice memos, and a universal search. The application also includes an App Launcher for quick access to installed applications (with optional native Android freeform floating window launching and a companion mini-bubble app switcher), a Widgets Panel for hosting, arranging, and resizing installed Android home-screen widgets across customizable pages, a Tools Panel for system controls including display brightness, media volume, screenshot capture, and power menu access, and a Mini Games Panel offering lightweight arcade games (such as Floaty, Stacker, Retro Neon Snake, and Lane Racer) directly within the floating overlay. The application prioritizes privacy by storing your personal data locally on your device, though certain features like Web Search and fetching link previews may require an internet connection.
 
 ## 2. Use of the Application
 
@@ -14,7 +14,7 @@ Floatkit is a mobile utility application designed to provide a floating sidebar 
 Subject to these Terms, we grant you a non-transferable, non-exclusive, revocable, limited license to use Floatkit for your personal, non-commercial purposes.
 
 ### 2.2 Device Permissions
-To function properly, Floatkit requires you to grant specific Android permissions (such as Display over other apps, Microphone, Storage (including All Files Access), Notifications, Query All Packages for the App Launcher and Widgets Panel, Modify System Settings for brightness control, and Vibration for tactile haptic feedback). You may also grant optional Android App Widget binding permission to place widgets in the Widgets Panel. You retain full control over these permissions and can revoke them at any time via your device settings, though this may disable certain app features. Advanced system controls like the Power Menu may optionally require Accessibility Service permissions, which you can enable or disable at any time.
+To function properly, Floatkit requires you to grant specific Android permissions (such as Display over other apps for the floating dock and freeform mini-bubble switcher, Microphone, Storage (including All Files Access), Notifications, Query All Packages for the App Launcher, Freeform launching, and Widgets Panel, Modify System Settings for brightness control, and Vibration for tactile haptic feedback). You may also grant optional Android App Widget binding permission to place widgets in the Widgets Panel. Freeform Window Mode uses standard Android window-launch options and does not require Accessibility permissions. You retain full control over these permissions and can revoke them at any time via your device settings, though this may disable certain app features. Advanced system controls like the Power Menu may optionally require Accessibility Service permissions, which you can enable or disable at any time.
 
 ### 2.3 Prohibited Activities
 You agree not to:
@@ -36,7 +36,7 @@ Floatkit offers optional premium features accessible through in-app purchases (L
 
 The Floatkit application is provided "AS IS" and "AS AVAILABLE" without any warranties of any kind, whether express or implied. 
 
-We do not warrant that the app will function uninterrupted, be error-free, or be completely secure. Since Floatkit runs as a background overlay, its performance heavily depends on your specific Android device's hardware, OS version, and battery optimization settings.
+We do not warrant that the app will function uninterrupted, be error-free, or be completely secure. Since Floatkit runs as a background overlay, its performance heavily depends on your specific Android device's hardware, OS version, and battery optimization settings. Additionally, Freeform Window Mode relies on native Android multi-window capabilities, your device manufacturer's OS implementation, Developer Options settings, and individual third-party app resizability; window positioning, multi-instance behavior, and freeform compatibility vary by device and target app and are not guaranteed on all Android devices.
 
 ## 5. Limitation of Liability
 
